@@ -1,0 +1,33 @@
+{
+  "name": "yummygreens-app",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "API pour la gestion du restaurant Yummy Greens",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "serve": "concurrently \"npm run dev\" \"cd ../frontend && npm run dev\""
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.21.2",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.1",
+    "mssql": "^9.3.2"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "restaurant",
+    "gestion",
+    "api"
+  ],
+  "author": "Votre Nom",
+  "license": "MIT"
+}
