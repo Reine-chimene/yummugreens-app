@@ -1,26 +1,26 @@
-# YummuGreens – tableaux de bord pour un restaurant
+# YummuGreens - restaurant dashboards
 
-Application de suivi d'activité pour un restaurant : chiffre d'affaires, ventes, stocks, marges et analyses, présentés dans des tableaux de bord.
+Activity tracking application for a restaurant: revenue, sales, stock, margins and analytics, shown in dashboards.
 
-L'API lit les données directement dans la base SQL Server du logiciel de gestion du restaurant (factures, articles, stocks) et les expose au frontend React.
+The API reads data directly from the SQL Server database of the restaurant's management software (invoices, items, stock) and serves it to the React front end.
 
 ## Stack
 
-| Partie | Technologies |
+| Part | Technologies |
 |---|---|
 | Frontend (`src/`) | React |
 | API (`server.js`, `routes/`, `controllers/`) | Node.js, Express, SQL Server (`mssql`), JWT, bcryptjs, Helmet |
 
 ## Pages
 
-Tableau de bord, Ventes, Stocks, Marges, Analyses.
+Dashboard, Sales, Stock, Margins, Analytics.
 
-## Lancer en local
+## Run locally
 
 ```bash
 npm install
 node server.js   # API
-npm start        # frontend React
+npm start        # React front end
 ```
 
-Le fichier de connexion `config/database.js` n'est pas versionné : il faut le créer avec les accès à la base SQL Server avant de lancer l'API.
+The connection file `config/database.js` is not in version control: create it with the SQL Server credentials before starting the API.
